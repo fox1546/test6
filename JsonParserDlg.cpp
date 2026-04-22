@@ -32,21 +32,6 @@ BOOL CJsonParserDlg::OnInitDialog()
 {
     CDialog::OnInitDialog();
 
-    ASSERT((IDM_ABOUTBOX & 0xFFF0) == IDM_ABOUTBOX);
-    ASSERT(IDM_ABOUTBOX < 0xF000);
-
-    CMenu* pSysMenu = GetSystemMenu(FALSE);
-    if (pSysMenu != NULL)
-    {
-        CString strAboutMenu;
-        strAboutMenu.LoadString(IDS_ABOUTBOX);
-        if (!strAboutMenu.IsEmpty())
-        {
-            pSysMenu->AppendMenu(MF_SEPARATOR);
-            pSysMenu->AppendMenu(MF_STRING, IDM_ABOUTBOX, strAboutMenu);
-        }
-    }
-
     SetIcon(m_hIcon, TRUE);
     SetIcon(m_hIcon, FALSE);
 
@@ -55,13 +40,7 @@ BOOL CJsonParserDlg::OnInitDialog()
 
 void CJsonParserDlg::OnSysCommand(UINT nID, LPARAM lParam)
 {
-    if ((nID & 0xFFF0) == IDM_ABOUTBOX)
-    {
-    }
-    else
-    {
-        CDialog::OnSysCommand(nID, lParam);
-    }
+    CDialog::OnSysCommand(nID, lParam);
 }
 
 void CJsonParserDlg::OnPaint()
@@ -638,7 +617,7 @@ void CJsonParserDlg::DisplayFormattedText(const CString& text)
 {
     m_treeResult.DeleteAllItems();
     
-    HTREEITEM hRoot = m_treeResult.InsertItem(L"格式化结果", TVI_ROOT);
+    HTREEITEM hRoot = m_treeResult.InsertItem(L"Formatted Result", TVI_ROOT);
     
     CString remaining = text;
     int lineNum = 1;
@@ -675,7 +654,7 @@ void CJsonParserDlg::OnBnClickedButtonFormat()
     if (input.IsEmpty())
     {
         m_treeResult.DeleteAllItems();
-        m_treeResult.InsertItem(L"请输入文本", TVI_ROOT);
+        m_treeResult.InsertItem(L"Please enter text", TVI_ROOT);
         return;
     }
     

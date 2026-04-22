@@ -1,11 +1,11 @@
 #pragma once
 
-// 以下宏定义要求的最低平台。要求的最低平台
-// 是具有运行应用程序所需功能的 Windows、Internet Explorer 等产品的
-// 最早版本。
+// The following macros define the minimum required platform.  The minimum required platform
+// is the earliest version of Windows, Internet Explorer etc. that has the necessary features to run 
+// your application.
 
-// 如果在指定版本或更早版本的平台上必须运行应用程序，则修改下列宏。
-// 有关不同平台对应值的最新信息，请参考 MSDN。
+// Modify the following defines if you have to target a platform prior to the ones specified below.
+// Refer to MSDN for the latest info on corresponding values for different platforms.
 
 #ifndef WINVER                
 #define WINVER 0x0501        
