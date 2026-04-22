@@ -1,0 +1,70 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+#include "afxres.h"
+#undef APSTUDIO_READONLY_SYMBOLS
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+
+#ifdef APSTUDIO_INVOKED
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""res\\JsonParser.rc2""  \r\n"
+    "\0"
+END
+
+#endif
+
+IDD_JSONPARSER_DIALOG DIALOGEX 0, 0, 600, 450
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "JSON解析器"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "输入文本:",IDC_STATIC,10,10,50,12
+    EDITTEXT        IDC_EDIT_INPUT,10,25,580,150,ES_MULTILINE | ES_AUTOVSCROLL | ES_AUTOHSCROLL | WS_VSCROLL | WS_HSCROLL
+    PUSHBUTTON      "格式化",IDC_BUTTON_FORMAT,260,185,80,25
+    LTEXT           "格式化结果:",IDC_STATIC,10,220,70,12
+    CONTROL         "",IDC_TREE_RESULT,"SysTreeView32",TVS_HASBUTTONS | TVS_HASLINES | TVS_LINESATROOT | WS_BORDER | WS_TABSTOP,10,235,580,205
+END
+
+STRINGTABLE
+BEGIN
+    IDS_ABOUTBOX            "关于 JSON解析器..."
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "JSON解析器"
+    AFX_IDS_IDLEMESSAGE     "就绪"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+#endif
+
+#ifndef APSTUDIO_INVOKED
+#include "res\JsonParser.rc2"
+#endif
