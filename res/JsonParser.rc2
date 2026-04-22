@@ -1,0 +1,6 @@
+#include "..\Resource.h"
+
+APSTUDIO_READONLY_SYMBOLS
+
+#include "afxres.h"
+#endif 
