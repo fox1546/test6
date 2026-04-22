@@ -1,4 +1,3 @@
-
 #include "stdafx.h"
 #include "JsonParser.h"
 #include "JsonParserDlg.h"

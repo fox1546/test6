@@ -1,4 +1,3 @@
-
 #define IDD_JSONPARSER_DIALOG        102
 #define IDR_MAINFRAME                128
 #define IDC_EDIT_INPUT                1000
