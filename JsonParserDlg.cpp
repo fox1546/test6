@@ -643,6 +643,7 @@ void CJsonParserDlg::DisplayFormattedText(const CString& text)
         m_treeResult.InsertItem(itemText, hRoot);
     }
     
+    m_treeResult.InsertItem(L"--- End ---", hRoot);
     m_treeResult.Expand(hRoot, TVE_EXPAND);
 }
 
